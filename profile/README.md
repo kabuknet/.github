@@ -27,8 +27,6 @@ Kabuk bağımsız bir yazılım stüdyosu. Ürünlerini fikir aşamasından mağ
 - **Kurallar kâğıtta kalmaz.** Kalite ve güvenlik kuralları her değişiklikte otomatik olarak denetlenir.
 - **Fikirden yayına tek elden.** Tasarımdan mağaza yayınına kadar her adım aynı elde yürür.
 
-Kurucu: [Barış Yerlikaya](https://kabuk.net/hakkimda/) · [GitHub](https://github.com/byerlikaya) · [LinkedIn](https://www.linkedin.com/in/barisyerlikaya/)
-
 ---
 
 ### English
