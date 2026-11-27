@@ -6,7 +6,7 @@
 
 <p align="center">
   İşe yarayan yazılımlar: mobil uygulama, oyun, yapay zeka.<br>
-  <a href="https://kabuk.net">kabuk.net</a> · <a href="mailto:iletisim@kabuk.net">iletisim@kabuk.net</a>
+  <a href="https://kabuk.net">kabuk.net</a> · <a href="mailto:contact@kabuk.net">contact@kabuk.net</a>
 </p>
 
 ---
@@ -33,4 +33,4 @@ Kabuk bağımsız bir yazılım stüdyosu. Ürünlerini fikir aşamasından mağ
 
 Kabuk is an independent software studio. It designs and ships its own products end to end, from the first sketch to the app store, and keeps them simple, durable and respectful of your data. Every product gets its own home on the web: [hesapta](https://hesapta.kabuk.net), [snaketetris](https://snaketetris.kabuk.net), [septum](https://septum.kabuk.net), [crewforth](https://crewforth.kabuk.net) and [reportai](https://reportai.kabuk.net) at kabuk.net.
 
-Say hello at [iletisim@kabuk.net](mailto:iletisim@kabuk.net) or visit [kabuk.net/en](https://kabuk.net/en/).
+Say hello at [contact@kabuk.net](mailto:contact@kabuk.net) or visit [kabuk.net/en](https://kabuk.net/en/).
