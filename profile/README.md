@@ -1,7 +1,7 @@
 <a href="https://kabuk.net">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-    <img src="assets/hero-light.png" width="100%" alt="Kabuk · From idea to release. Apps, games and AI tools.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/hero-dark.png">
+    <img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/hero-light.png" width="100%" alt="Kabuk · From idea to release. Apps, games and AI tools.">
   </picture>
 </a>
 
@@ -16,20 +16,20 @@ Kabuk is an independent software studio. We design, build and ship our own produ
 ## Work
 
 <p align="center">
-  <a href="https://pixelpond.kabuk.net"><img src="assets/card-pixelpond.png" width="49%" alt="Pixel Pond"></a>
-  <a href="https://snaketetris.kabuk.net"><img src="assets/card-snaketetris.png" width="49%" alt="Snake Tetris"></a>
+  <a href="https://pixelpond.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-pixelpond.png" width="49%" alt="Pixel Pond"></a>
+  <a href="https://snaketetris.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-snaketetris.png" width="49%" alt="Snake Tetris"></a>
 </p>
 <p align="center">
-  <a href="https://reportai.kabuk.net"><img src="assets/card-reportai.png" width="49%" alt="ReportAI"></a>
-  <a href="https://hesapta.kabuk.net"><img src="assets/card-hesapta.png" width="49%" alt="Hesapta"></a>
+  <a href="https://reportai.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-reportai.png" width="49%" alt="ReportAI"></a>
+  <a href="https://hesapta.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-hesapta.png" width="49%" alt="Hesapta"></a>
 </p>
 <p align="center">
-  <a href="https://crewforth.kabuk.net"><img src="assets/card-crewforth.png" width="49%" alt="Crewforth"></a>
-  <a href="https://satelliteeye.kabuk.net"><img src="assets/card-satelliteeye.png" width="49%" alt="Satellite Eye"></a>
+  <a href="https://crewforth.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-crewforth.png" width="49%" alt="Crewforth"></a>
+  <a href="https://satelliteeye.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-satelliteeye.png" width="49%" alt="Satellite Eye"></a>
 </p>
 <p align="center">
-  <a href="https://septum.kabuk.net"><img src="assets/card-septum.png" width="49%" alt="Septum"></a>
-  <a href="https://smartrag.kabuk.net"><img src="assets/card-smartrag.png" width="49%" alt="SmartRAG"></a>
+  <a href="https://septum.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-septum.png" width="49%" alt="Septum"></a>
+  <a href="https://smartrag.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-smartrag.png" width="49%" alt="SmartRAG"></a>
 </p>
 
 ## How we build
