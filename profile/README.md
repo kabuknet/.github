@@ -1,36 +1,50 @@
+<a href="https://kabuk.net">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+    <img src="assets/hero-light.png" width="100%" alt="Kabuk · From idea to release. Apps, games and AI tools.">
+  </picture>
+</a>
+
 <p align="center">
-  <a href="https://kabuk.net"><img src="kabuk-logo.svg" width="72" height="72" alt="Kabuk"></a>
+  <a href="https://kabuk.net"><img src="https://img.shields.io/badge/kabuk.net-16181D?style=for-the-badge&logoColor=white" alt="kabuk.net"></a>
+  <a href="https://www.youtube.com/@kabuknet"><img src="https://img.shields.io/badge/YouTube-@kabuknet-5B5BF0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="mailto:contact@kabuk.net"><img src="https://img.shields.io/badge/contact@kabuk.net-F2994A?style=for-the-badge&logo=maildotru&logoColor=white" alt="contact@kabuk.net"></a>
 </p>
 
-<h1 align="center">Kabuk</h1>
+Kabuk is an independent software studio. We design, build and ship our own products end to end, from the first sketch to the app store: simple, durable, and respectful of your data. Every product has its own home on the web.
+
+## Work
 
 <p align="center">
-  İşe yarayan yazılımlar: mobil uygulama, oyun, yapay zeka.<br>
-  <a href="https://kabuk.net">kabuk.net</a> · <a href="mailto:contact@kabuk.net">contact@kabuk.net</a>
+  <a href="https://pixelpond.kabuk.net"><img src="assets/card-pixelpond.png" width="49%" alt="Pixel Pond"></a>
+  <a href="https://snaketetris.kabuk.net"><img src="assets/card-snaketetris.png" width="49%" alt="Snake Tetris"></a>
+</p>
+<p align="center">
+  <a href="https://reportai.kabuk.net"><img src="assets/card-reportai.png" width="49%" alt="ReportAI"></a>
+  <a href="https://hesapta.kabuk.net"><img src="assets/card-hesapta.png" width="49%" alt="Hesapta"></a>
+</p>
+<p align="center">
+  <a href="https://crewforth.kabuk.net"><img src="assets/card-crewforth.png" width="49%" alt="Crewforth"></a>
+  <a href="https://satelliteeye.kabuk.net"><img src="assets/card-satelliteeye.png" width="49%" alt="Satellite Eye"></a>
+</p>
+<p align="center">
+  <a href="https://septum.kabuk.net"><img src="assets/card-septum.png" width="49%" alt="Septum"></a>
+  <a href="https://smartrag.kabuk.net"><img src="assets/card-smartrag.png" width="49%" alt="SmartRAG"></a>
 </p>
 
----
+## How we build
 
-Kabuk bağımsız bir yazılım stüdyosu. Ürünlerini fikir aşamasından mağazaya kadar kendisi tasarlar ve geliştirir; verinizi koruyan, sade ve uzun soluklu uygulamalar üretir. Her ürünün kendine ait bir adresi var.
-
-| Ürün | Ne yapar | Durum |
+| **Your data stays yours** | **Rules don't stay on paper** | **One hand, idea to release** |
 |---|---|---|
-| [Hesapta](https://hesapta.kabuk.net) | Ödemelerinizi zamanında hatırlatan, gelirinizi ve birikiminizi tek ekranda gösteren mobil uygulama | Google Play'de |
-| [Snake Tetris](https://snaketetris.kabuk.net) | Yılanın düşen blokların arasındaki boşluklara yerleşip bloğa dönüştüğü bulmaca oyunu | Geliştiriliyor |
-| [Septum](https://septum.kabuk.net) | Yapay zekaya giden metindeki kişisel verileri bilgisayarınızda bulup maskeleyen açık kaynak ara katman | [Açık kaynak](https://github.com/byerlikaya/Septum) |
-| [Crewforth](https://crewforth.kabuk.net) | Claude Code için hazır mühendislik ekibi: uzman ajanlar, komutlar, kalite kapıları | [Açık kaynak](https://github.com/crewforth/crewforth) |
-| [ReportAI](https://reportai.kabuk.net) | Şirketin kendi sunucusunda çalışan, sorulara rapor ve grafikle yanıt veren veri platformu | Geliştiriliyor |
+| Personal and financial data stays on your phone or on your own server unless there is a real reason to move it. | Quality and security rules are written down and checked automatically on every change. | Design, engineering and store release are run by the same hands, so every decision lands in the product intact. |
 
-**İlkeler**
+<details>
+<summary><b>Türkçe</b></summary>
 
-- **Veri sahibinde kalır.** Kişisel ve finansal veriler, gerçek bir gerekçe olmadıkça telefondan ya da şirketin kendi sunucusundan çıkmaz.
-- **Kurallar kâğıtta kalmaz.** Kalite ve güvenlik kuralları her değişiklikte otomatik olarak denetlenir.
-- **Fikirden yayına tek elden.** Tasarımdan mağaza yayınına kadar her adım aynı elde yürür.
+<br>
 
----
+Kabuk, mobil uygulama, oyun ve yapay zeka araçları geliştiren bağımsız bir yazılım stüdyosu. Ürünlerini fikir aşamasından mağazaya kadar kendisi tasarlar, geliştirir ve yayına alır. Her ürünün kendine ait bir adresi var; hepsi aynı ilkelerle yapılır: veri sahibinde kalır, kurallar kâğıtta kalmaz, fikirden yayına tek elden.
 
-### English
+Ürünler ve ayrıntılar için [kabuk.net](https://kabuk.net), oyun videoları için [YouTube](https://www.youtube.com/@kabuknet), iletişim için [contact@kabuk.net](mailto:contact@kabuk.net).
 
-Kabuk is an independent software studio. It designs and ships its own products end to end, from the first sketch to the app store, and keeps them simple, durable and respectful of your data. Every product gets its own home on the web: [hesapta](https://hesapta.kabuk.net), [snaketetris](https://snaketetris.kabuk.net), [septum](https://septum.kabuk.net), [crewforth](https://crewforth.kabuk.net) and [reportai](https://reportai.kabuk.net) at kabuk.net.
-
-Say hello at [contact@kabuk.net](mailto:contact@kabuk.net) or visit [kabuk.net/en](https://kabuk.net/en/).
+</details>
