@@ -16,20 +16,40 @@ Kabuk is an independent software studio. We design, build and ship our own produ
 ## Work
 
 <p align="center">
-  <a href="https://pixelpond.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-pixelpond.png" width="49%" alt="Pixel Pond"></a>
-  <a href="https://snaketetris.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-snaketetris.png" width="49%" alt="Snake Tetris"></a>
+  <a href="https://mysweetpet.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-mysweetpet.png" width="49%" alt="My Sweet Pet"></a>
+  <a href="https://inklet.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-inklet.png" width="49%" alt="Inklet Sudoku"></a>
 </p>
 <p align="center">
-  <a href="https://reportai.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-reportai.png" width="49%" alt="ReportAI"></a>
+  <a href="https://pushbang.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-pushbang.png" width="49%" alt="PushBang"></a>
+  <a href="https://medalrush.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-medalrush.png" width="49%" alt="Medal Rush"></a>
+</p>
+<p align="center">
+  <a href="https://godurugo.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-godurugo.png" width="49%" alt="Go Duru Go"></a>
+  <a href="https://recyclejam.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-recyclejam.png" width="49%" alt="Recycle Jam"></a>
+</p>
+<p align="center">
+  <a href="https://leapgrid.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-leapgrid.png" width="49%" alt="Leapgrid"></a>
+  <a href="https://isleplot.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-isleplot.png" width="49%" alt="Isleplot"></a>
+</p>
+<p align="center">
+  <a href="https://wickswing.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-wickswing.png" width="49%" alt="Wickswing"></a>
+  <a href="https://paintypanda.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-paintypanda.png" width="49%" alt="Painty Panda"></a>
+</p>
+<p align="center">
+  <a href="https://pixelpond.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-pixelpond.png" width="49%" alt="Pixel Pond"></a>
+  <a href="https://smartrag.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-smartrag.png" width="49%" alt="SmartRAG"></a>
+</p>
+<p align="center">
+  <a href="https://snaketetris.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-snaketetris.png" width="49%" alt="Snake Tetris"></a>
   <a href="https://hesapta.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-hesapta.png" width="49%" alt="Hesapta"></a>
 </p>
 <p align="center">
   <a href="https://crewforth.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-crewforth.png" width="49%" alt="Crewforth"></a>
-  <a href="https://satelliteeye.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-satelliteeye.png" width="49%" alt="Satellite Eye"></a>
+  <a href="https://septum.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-septum.png" width="49%" alt="Septum"></a>
 </p>
 <p align="center">
-  <a href="https://septum.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-septum.png" width="49%" alt="Septum"></a>
-  <a href="https://smartrag.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-smartrag.png" width="49%" alt="SmartRAG"></a>
+  <a href="https://satelliteeye.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-satelliteeye.png" width="49%" alt="Satellite Eye"></a>
+  <a href="https://reportai.kabuk.net"><img src="https://raw.githubusercontent.com/kabuknet/.github/main/profile/assets/card-reportai.png" width="49%" alt="ReportAI"></a>
 </p>
 
 ## How we build
